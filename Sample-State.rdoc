@@ -1,6 +1,6 @@
 disMike Sample State
 
-```
+```javascript
 {
   entities: {
     servers: {
