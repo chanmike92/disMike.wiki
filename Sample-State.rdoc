@@ -1,5 +1,6 @@
 disMike Sample State
 
+```
 {
   entities: {
     servers: {
@@ -93,3 +94,4 @@ disMike Sample State
     email: "example@email.com",
   }
 }
+```
