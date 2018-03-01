@@ -6,6 +6,8 @@ Session
   * SessionForm
   * NewUserForm
 
+
+
 ServerPage
 * NavBar
   * ServerIndexContainer
@@ -19,13 +21,19 @@ ServerPage
         * UserIndexItem
     * CreateServerForm
       
+
+
 CreateServerForm
   * CreateServer
   * JoinServer
      * ServerIndexItem [:id]
 
+
+
 CreateChannelForm
   CreateChannel
+
+
 
 UserSearch
 * UserSearchIndex
