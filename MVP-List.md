@@ -1,6 +1,6 @@
 Project: Discord Clone
 
-App Name: conVerse
+App Name: disMike
 
 Summary: Discord is a chat application that allow users to live chat, direct message, share links. It allow users to create servers which has several channels that users can join to chat.
 
