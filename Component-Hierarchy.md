@@ -1,14 +1,14 @@
 conVerse Component Hierarchy
 
 
-Session
+**Session**
 * SessionFormContainer
   * SessionForm
   * NewUserForm
 
 
 
-ServerPage
+**ServerPage**
 * NavBar
   * ServerIndexContainer
     * ServerIndexItem
@@ -23,19 +23,19 @@ ServerPage
       
 
 
-CreateServerForm
+**CreateServerForm**
   * CreateServer
   * JoinServer
      * ServerIndexItem [:id]
 
 
 
-CreateChannelForm
+**CreateChannelForm**
   CreateChannel
 
 
 
-UserSearch
+**UserSearch**
 * UserSearchIndex
   * UserSearchIndexItem
 
