@@ -31,7 +31,7 @@ conVerse Component Hierarchy
 
 
 **CreateChannelForm**
-  CreateChannel
+  * CreateChannel
 
 
 
