@@ -1,7 +1,38 @@
 disMike Routes
 
-Frontend Routes
+
+**Frontend Routes**
 * /login
 * /signup
-* /server/:serverID/channel/channelID -- should auto take the first channel of server
- 
+* /:serverID/:channelID
+* /@me/:channelID  -- @me is like a server // spoofed
+
+
+**API Endpoints**
+
+Users
+
+* GET /api/users - returns the user information for the User Search feature
+* POST /api/users - sign up
+* PATCH /api/users/:user_id - update user
+* DELETE /api/users/:user_id - delete user
+
+Session
+
+* POST /api/sessions - user logs in
+* DELETE /api/sessions - logs out current user
+
+Server
+
+* POST /api/server - create channel
+* GET /api/server/:server_id - returns channel
+* PATCH /api/server/:server_id - update channel
+* DELETE /api/server/:server_id - delete channel
+
+Channel
+
+* POST /api/channel - create channel
+* GET /api/channel/:channel_id - returns channel
+* PATCH /api/channel/:channel_id - update channel
+* DELETE /api/channel/:channel_id - delete channel
+
