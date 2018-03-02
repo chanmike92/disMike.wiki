@@ -1,5 +1,6 @@
-disMike Routes
+**disMike Routes**
 
+***
 
 **Frontend Routes**
 * /login
@@ -7,6 +8,7 @@ disMike Routes
 * /server/:serverID/channel/:channelID
 * /@me/:channelID  -- @me is like a server // spoofed
 
+***
 
 **API Endpoints**
 
