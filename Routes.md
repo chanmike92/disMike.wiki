@@ -32,7 +32,13 @@ Server
 Channel
 
 * POST /api/channel - create channel
+* GET /api/channel - returns all channel for server
 * GET /api/channel/:channel_id - returns channel
 * PATCH /api/channel/:channel_id - update channel
 * DELETE /api/channel/:channel_id - delete channel
+
+Message
+
+* POST /api/channel - create message
+* GET /api/messages/ - returns all messages for channel
 
