@@ -33,6 +33,8 @@ disMike Component Hierarchy
 **CreateChannelForm**
   * CreateChannel
 
+**CreateMessageForm**
+  * CreateMessage
 
 
 **UserSearch**
