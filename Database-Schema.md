@@ -50,7 +50,7 @@ disMike Database Schema
 
 ***
 
-**Server Subscription**
+**ServerSubscription**
 
 | Column Name           | Data Type     | Details                 |
 | --------------------- | ------------- | ----------------------- |
