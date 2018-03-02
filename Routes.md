@@ -4,7 +4,7 @@ disMike Routes
 **Frontend Routes**
 * /login
 * /signup
-* /:serverID/:channelID
+* /server/:serverID/channel/:channelID
 * /@me/:channelID  -- @me is like a server // spoofed
 
 
