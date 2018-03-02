@@ -15,7 +15,7 @@ disMike Database Schema
 
 ***
 
-**SERVERS**
+**Server**
 
 | Column Name    | Data Type     | Details                 |
 | -------------- | ------------- | ----------------------- |
