@@ -44,7 +44,8 @@ disMike Database Schema
 | id             | Integer       | primary key, not null   |
 | body           | Integer       | not null                |
 | author_id      | Integer       | foreign key, not null   |   
-| channel_id     | Integer       | foreign key, not null   |   
+| channel_id     | Integer       | foreign key             |
+| dm_id          | Integer       | foreign key             |      
 | timestamp      | datetime      | not null                |     
 
 
@@ -57,17 +58,14 @@ disMike Database Schema
 | id                    | Integer       | primary key, not null   |
 | user_id               | String        | foreign key, not null   | 
 | server_id             | String        | foreign key, not null   | 
-| [user_id, server_id]  | Data Type     | indexed, unique         |
 | timestamp             | datetime      | not null                |
 
 ***
 
-**ServerChannels**
+**DirectMessages**
 
-| Column Name              | Data Type     | Details                 |
-| ------------------------ | ------------- | ----------------------- |
-| id                       | Integer       | primary key, not null   |
-| channel_id               | Integer       | foreign key, not null   | 
-| server_id                | Integer       | foreign key, not null   | 
-| [channel_id, server_id]  |               | indexed, unique         |
-| timestamp                | datetime      | not null                |
+| Column Name           | Data Type     | Details                 |
+| --------------------- | ------------- | ----------------------- |
+| id                    | Integer       | primary key, not null   |
+| user_id               | String        | foreign key, not null   | 
+
