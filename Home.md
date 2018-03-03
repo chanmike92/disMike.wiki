@@ -1,6 +1,6 @@
 Welcome to the conVerse wiki!
 
-# conVerse Proposal
+# disMike Proposal
 
 [conVerse Heroku]() (This link does not work yet)
 
