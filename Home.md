@@ -2,7 +2,7 @@ Welcome to the conVerse wiki!
 
 # disMike Proposal
 
-[conVerse Heroku]() (This link does not work yet)
+[disMike Heroku]() (This link does not work yet)
 
 + [[MVP List]](https://github.com/chanmike92/converse/wiki/MVP-List)
 + [[Schema]](https://github.com/chanmike92/converse/wiki/Database-Schema)
