@@ -6,7 +6,7 @@
 * /login
 * /signup
 * /server/:serverID/channel/:channelID
-* /@me/:channelID  -- @me is like a server // spoofed
+* /user/:userID/dm/:dm_id  -- directmessages
 
 ***
 
@@ -41,6 +41,11 @@ Channel
 
 Message
 
-* POST /api/channel - create message
-* GET /api/messages/ - returns all messages for channel
+* POST /api/messages/ - create message
+* GET /api/messages/ - returns all messages for channel/direct messages
+
+DirectMessages
+
+* POST /api/directmessages/ - create direct message channels
+* GET /api/directmessages/ - returns all direct messages associated with user
 
