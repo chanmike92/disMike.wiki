@@ -13,10 +13,17 @@ General features:
 
 Specific Features:
 1. Live chat
+  * Messages are sent and received live using websockets with Action Cable
+  * Messages are updated to both sender and recipients
+  * Smooth navigation and styling
 2. “Servers”/Channels
+  * Users can create, join, and leave servers
+  * Users can create channels within server
+  * Users can post messages to servers
 3. Direct Message
+  * Users can direct message individual users
 4. Teams or multi-person DM
-
+  * Users can direct message multiple people
 Bonus: 
 - allow link/thumbnail preview in chat box
 - friend list feature
