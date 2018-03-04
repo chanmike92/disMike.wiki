@@ -24,6 +24,9 @@ Specific Features:
   * Users can direct message individual users
 4. Teams or multi-person DM
   * Users can direct message multiple people
+
+***
+
 Bonus: 
 - allow link/thumbnail preview in chat box
 - friend list feature
