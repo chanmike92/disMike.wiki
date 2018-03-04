@@ -5,7 +5,7 @@
 **Frontend Routes**
 * /login
 * /signup
-* /server/:serverID/channel/:channelID
+* /user/:userID//server/:serverID/channel/:channelID
 * /user/:userID/dm -- list of all direct message channels
 * /user/:userID/dm/:dm_id  -- all messages for specific channel
 
