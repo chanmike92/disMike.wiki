@@ -67,5 +67,6 @@ disMike Database Schema
 | Column Name           | Data Type     | Details                 |
 | --------------------- | ------------- | ----------------------- |
 | id                    | Integer       | primary key, not null   |
-| user_id               | String        | foreign key, not null   | 
+| user_id               | Integer       | foreign key, not null   |
+
 
