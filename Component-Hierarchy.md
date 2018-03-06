@@ -12,12 +12,12 @@ disMike Component Hierarchy
 * NavBar
   * ServerIndexContainer
     * ServerIndexItem
-      * ChannelIndexContainer - /server/:id
-        * ChannelIndexItem - /server/:id/:id
+      * ChannelIndexContainer
+        * ChannelIndexItem
         * CreateChannelForm
       * MessageIndexContainer
         * MessageIndexItem
-      * UserIndexContainer - /server/:id/
+      * UserIndexContainer
         * UserIndexItem
     * CreateServerForm
       
@@ -26,7 +26,7 @@ disMike Component Hierarchy
 **CreateServerForm**
   * CreateServer
   * JoinServer
-     * ServerIndexItem [:id]
+     * ServerIndexItem
 
 
 
