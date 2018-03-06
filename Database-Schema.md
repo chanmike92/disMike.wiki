@@ -44,8 +44,8 @@ disMike Database Schema
 | id             | Integer       | primary key, not null   |
 | body           | Integer       | not null                |
 | author_id      | Integer       | foreign key, not null   |   
-| channel_id     | Integer       | foreign key             |
-| dm_id          | Integer       | foreign key             |      
+| dm_channel_id  | Integer       | foreign key, not null   |
+| message_type   | Boolean       | not null                |      
 | timestamp      | datetime      | not null                |     
 
 
