@@ -18,7 +18,6 @@ Users
 
 * GET /api/users - returns the user information for the User Search feature
 * POST /api/users - sign up
-* PATCH /api/users/:user_id - update user
 * DELETE /api/users/:user_id - delete user
 
 Session
