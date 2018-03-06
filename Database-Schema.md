@@ -7,7 +7,7 @@ disMike Database Schema
 | id             | Integer       | primary key, not null   |
 | username       | String        | not null                |
 | email          | String        | not null                |
-| session_token  | Data Type     | not null                |
+| session_token  | String        | not null                |
 | password_digest| String        | not null                |     
 | img_url        | String        |                         |
 | timestamp      | datetime      | not null                |
