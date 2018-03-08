@@ -1,4 +1,4 @@
-Welcome to the conVerse wiki!
+Welcome to the disMike wiki!
 
 # disMike Proposal
 
