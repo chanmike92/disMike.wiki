@@ -32,7 +32,8 @@ disMike Database Schema
 | -------------- | ------------- | ----------------------- |
 | id             | Integer       | primary key, not null   |
 | name           | String        | not null                |
-| server_id      | Integer       | foreign key, not null   |   
+| server_id      | Integer       | foreign key, not null   | 
+| channel_type   | Boolean       | not null                |   
 | timestamp      | datetime      | not null                |
 
 ***
@@ -43,9 +44,8 @@ disMike Database Schema
 | -------------- | ------------- | ----------------------- |
 | id             | Integer       | primary key, not null   |
 | body           | Integer       | not null                |
-| author_id      | Integer       | foreign key, not null   |   
-| dm_channel_id  | Integer       | foreign key, not null   |
-| message_type   | Boolean       | not null                |      
+| author_id      | Integer       | foreign key, not null   |
+| channel_id     | Integer       | not null                |      
 | timestamp      | datetime      | not null                |     
 
 
